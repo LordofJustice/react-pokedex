@@ -1,5 +1,6 @@
 * {
   margin: 0;
+  box-sizing: border-box;
 }
 
 body {
@@ -31,12 +32,14 @@ nav {
 input {
   height: 35px;
   font-size: 20px;
+  font-weight: 300;
   width: 250px;
   margin: 15px;
 }
 
 .search-bar {
   top: 0px;
+  height: 69px;
   position: sticky;
   display: flex;
   justify-content: flex-end;
@@ -55,7 +58,7 @@ input {
   color: #666;
   font-size: 28px;
   text-decoration: none;
-} 
+}
 
 .active {
   color: ghostwhite;
@@ -64,7 +67,7 @@ input {
 #cards-container {
   height: auto;
   width: 100%;
-  gap: 3rem;
+  gap: 4rem;
   padding-left: 2rem;
   padding-top: 2rem;
   display: flex;
@@ -126,7 +129,6 @@ input {
   justify-content: space-evenly;
 }
 
-
 .type-name {
   font-family: sans-serif;
   font-size: 16px;
@@ -143,7 +145,7 @@ input {
   height: auto;
   display: flex;
   flex-direction: column;
-  gap : 0.3rem;
+  gap: 0.3rem;
   line-height: 1.3em;
 }
 
@@ -155,7 +157,7 @@ input {
 }
 
 .stat:last-child {
-   border-bottom: 0;
+  border-bottom: 0;
 }
 
 .stat-name {

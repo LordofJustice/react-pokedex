@@ -55,7 +55,7 @@ const PokemonCards = ({ allPokemon, type, name }) => {
   const filteredPokemon = filterPokemon(allPokemon, type, name);
 
   if (filteredPokemon.length === 0) {
-    return <h1>No Pokemon Found</h1>
+    return <h1>No Pokemon Found</h1>;
   }
 
   const Pokemon = filteredPokemon.map((p) => (
@@ -67,6 +67,7 @@ const PokemonCards = ({ allPokemon, type, name }) => {
       stats={p.stats}
     />
   ));
+
   return <section id="cards-container">{Pokemon}</section>;
 };
 
@@ -105,19 +106,19 @@ const App = ({ data }) => {
         <Types types={data.types} currentType={currentType} setType={setType} />
       </nav>
       <div className="container">
-        <div className="search-bar" >
-      <input
-          type="text"
-          placeholder="Search Pokemon..."
-          value={searchName}
-          onChange={(e) => setSearchName(e.target.value)}
-        />
+        <div className={`search-bar ${currentType}`}>
+          <input
+            type="text"
+            placeholder="Search Pokemon..."
+            value={searchName}
+            onChange={(e) => setSearchName(e.target.value)}
+          />
         </div>
-      <PokemonCards
-        allPokemon={data.pokemon}
-        type={currentType}
-        name={searchName}
-      />
+        <PokemonCards
+          allPokemon={data.pokemon}
+          type={currentType}
+          name={searchName}
+        />
       </div>
     </main>
   );
